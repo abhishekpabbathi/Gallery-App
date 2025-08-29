@@ -1,0 +1,22 @@
+.thumbnail-button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.image {
+  width: 80px;
+  height: 80px;
+  border-radius: 6px;
+  opacity: 0.5;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.image.active {
+  opacity: 1;
+}
+
+.ListEl {
+  list-style-type: none;
+}
